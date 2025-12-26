@@ -1,0 +1,75 @@
+[
+  {
+    "id": 1,
+    "title": "Senior Full Stack Developer (React/Node)",
+    "company": "TechNova Solutions",
+    "location": "Bengaluru, India",
+    "type": "Full-time",
+    "experience": "Senior",
+    "role": "Software Development",
+    "skills": ["React", "Node.js", "PostgreSQL"],
+    "posted": "2 days ago",
+    "isHot": true
+  },
+  {
+    "id": 2,
+    "title": "UX/UI Designer for Mobile App",
+    "company": "Creative Flow Media",
+    "location": "Remote",
+    "type": "Contract",
+    "experience": "Mid-Level",
+    "role": "Design",
+    "skills": ["Figma", "Prototyping", "User Research"],
+    "posted": "1 week ago",
+    "isHot": false
+  },
+  {
+    "id": 3,
+    "title": "Data Scientist - AI/ML",
+    "company": "DataGenius Labs",
+    "location": "Mumbai, India",
+    "type": "Full-time",
+    "experience": "Senior",
+    "role": "Data Science & AI",
+    "skills": ["Python", "TensorFlow", "Deep Learning"],
+    "posted": "1 hour ago",
+    "isHot": true
+  },
+  {
+    "id": 4,
+    "title": "Junior Frontend Engineer",
+    "company": "StartUp Alpha",
+    "location": "Pune, India",
+    "type": "Full-time",
+    "experience": "Entry-Level",
+    "role": "Software Development",
+    "skills": ["HTML", "CSS", "JavaScript"],
+    "posted": "3 weeks ago",
+    "isHot": false
+  },
+  {
+    "id": 5,
+    "title": "Cloud Infrastructure Specialist (AWS)",
+    "company": "CloudBridge Inc.",
+    "location": "Remote",
+    "type": "Full-time",
+    "experience": "Expert",
+    "role": "IT Infrastructure",
+    "skills": ["AWS", "Kubernetes", "Terraform"],
+    "posted": "5 days ago",
+    "isHot": true
+  },
+  
+  {
+    "id": 6,
+    "title": "Technical Writer",
+    "company": "DocuStream",
+    "location": "Chennai, India",
+    "type": "Part-time",
+    "experience": "Mid-Level",
+    "role": "Content Creation",
+    "skills": ["Documentation", "Jira", "AP Style"],
+    "posted": "1 month ago",
+    "isHot": false
+  }
+]

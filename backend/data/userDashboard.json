@@ -1,0 +1,36 @@
+{
+  "profile": {
+    "name": "Komal Kumari",
+    "role": "user",
+    "location": "Remote",
+    "title": "Full-Stack Developer | Video Verified"
+  },
+  "profileComplete": 75,
+  "badges": [
+    { "name": "Video Verified", "icon": "CheckCircle", "color": "success.main" },
+    { "name": "Top 5% Skill Score", "icon": "Crown", "color": "warning.main" },
+    { "name": "10+ Apps", "icon": "Briefcase", "color": "info.main" }
+  ],
+  "analytics": {
+    "profileViews": 124,
+    "jobsViewed": 45,
+    "engagementPoints": 850
+  },
+  "appliedJobs": [
+    { "id": 1, "title": "AI/ML Engineer", "company": "TechNova Solutions", "status": "Interview Scheduled", "location": "Bangalore", "days": 2 },
+    { "id": 2, "title": "Frontend Developer", "company": "Vibe Media", "status": "Shortlisted", "location": "Remote", "days": 5 },
+    { "id": 3, "title": "Product Manager", "company": "Zeta Corp", "status": "Application Viewed", "location": "Mumbai", "days": 10 },
+    { "id": 4, "title": "Data Analyst", "company": "Innovate Inc.", "status": "Application Sent", "location": "Pune", "days": 15 }
+  ],
+  "savedJobs": [
+    { "id": 5, "title": "Senior UI Designer", "company": "Creative Flow", "location": "Delhi NCR", "salary": "₹18L - ₹25L" },
+    { "id": 6, "title": "DevOps Specialist", "company": "CloudNet", "location": "Hyderabad", "salary": "₹12L - ₹15L" }
+  ],
+  "suggestedJobs": [
+    { "id": 7, "title": "React Native Dev", "company": "AppGenie", "location": "Remote", "match": 92 },
+    { "id": 8, "title": "Backend Node.js", "company": "API Labs", "location": "Bangalore", "match": 88 },
+    { "id": 9, "title": "Game Developer", "company": "Pixel Play", "location": "Remote", "match": 81 }
+  ],
+  "resumeUpdated": "2 days ago",
+  "resumeScore": 8.5
+}

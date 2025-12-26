@@ -1,0 +1,72 @@
+{
+  "analytics": {
+    "totalUsers": 4500,
+    "activeCandidates": 2800,
+    "activeEmployers": 450,
+    "jobsPostedLast30Days": 120,
+    "siteTraffic": 85000,
+    "gamificationEngagement": 72
+  },
+  "topCategories": [
+    {
+      "name": "Software Development",
+      "count": 350
+    },
+    {
+      "name": "Data Science & AI",
+      "count": 210
+    },
+    {
+      "name": "UX/UI Design",
+      "count": 180
+    }
+  ],
+  "candidates": [
+    {
+      "id": "C001",
+      "name": "Alok Varma",
+      "email": "alok@mail.com",
+      "status": "Suspended",
+      "profileComplete": 90
+    },
+    {
+      "id": "C002",
+      "name": "Bhavna Joshi",
+      "email": "bhavna@mail.com",
+      "status": "Suspended",
+      "profileComplete": 75
+    }
+  ],
+  "employers": [
+    {
+      "id": "E001",
+      "company": "TechNova Solutions",
+      "contact": "vikram@tn.com",
+      "status": "Verified",
+      "jobsPosted": 5
+    },
+    {
+      "id": "E002",
+      "company": "Creative Flow Media",
+      "contact": "priya@cfm.in",
+      "status": "Pending",
+      "jobsPosted": 1
+    }
+  ],
+  "jobs": [
+    {
+      "id": "J001",
+      "title": "Senior AI Engineer",
+      "company": "TechNova Solutions",
+      "status": "Active",
+      "applicants": 45
+    },
+    {
+      "id": "J002",
+      "title": "Remote UI Designer",
+      "company": "Creative Flow Media",
+      "status": "Inactive",
+      "applicants": 78
+    }
+  ]
+}

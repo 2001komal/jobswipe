@@ -1,0 +1,74 @@
+{
+  "company": "TechNova Solutions",
+  "name": "Vikram Gupta",
+  "analytics": {
+    "totalJobs": 5,
+    "postViews": 8500,
+    "applicationsReceived": 212,
+    "shortlistRate": "15%",
+    "engagementScore": 920
+  },
+  "jobPosts": [
+    {
+      "id": 101,
+      "title": "Senior AI/ML Engineer",
+      "description": "Looking for an experienced AI/ML engineer with 5+ years experience",
+      "status": "Active",
+      "applicants": 45,
+      "views": 1200,
+      "published": "3 days ago"
+    },
+    {
+      "id": 102,
+      "title": "UX/UI Designer (Remote)",
+      "description": "Design beautiful and intuitive user interfaces for our web platform",
+      "status": "Active",
+      "applicants": 78,
+      "views": 3500,
+      "published": "1 week ago"
+    },
+    {
+      "id": 103,
+      "title": "Data Analyst Internship",
+      "description": "Great opportunity for fresh graduates to learn data analysis",
+      "status": "Paused",
+      "applicants": 89,
+      "views": 3800,
+      "published": "2 weeks ago"
+    }
+  ],
+  "candidates": [
+    {
+      "id": 201,
+      "name": "Aarav Singh",
+      "title": "ML Specialist",
+      "status": "Interview Scheduled",
+      "vibeMatch": 95,
+      "points": 650
+    },
+    {
+      "id": 202,
+      "name": "Neha Patil",
+      "title": "Python Developer",
+      "status": "Shortlisted",
+      "vibeMatch": 88,
+      "points": 520
+    },
+    {
+      "id": 203,
+      "name": "Rohit Verma",
+      "title": "Data Scientist",
+      "status": "Application Viewed",
+      "vibeMatch": 79,
+      "points": 410
+    },
+    {
+      "id": 204,
+      "name": "Kavya Reddy",
+      "title": "AI Enthusiast",
+      "status": "New Application",
+      "vibeMatch": 72,
+      "points": 350
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "title": "How to Ace Your Job Interview",
+    "author": "John Doe",
+    "date": "2024-01-15",
+    "content": "Learn the best practices for preparing and succeeding in job interviews...",
+    "image": "https://via.placeholder.com/400x200?text=Interview+Tips"
+  },
+  {
+    "id": 2,
+    "title": "Navigating Career Transitions",
+    "author": "Jane Smith",
+    "date": "2024-01-10",
+    "content": "Tips on how to successfully transition between different career paths...",
+    "image": "https://via.placeholder.com/400x200?text=Career+Transition"
+  }
+]

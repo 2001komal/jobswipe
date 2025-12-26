@@ -1,0 +1,41 @@
+{
+  "company": "JobVibes",
+  "tagline": "Your Career, Our Mission",
+  "description": "JobVibes connects talented professionals with great opportunities using data-driven matching.",
+  "mission": "Empower job seekers and employers through smart matching.",
+  "vision": "Become the most trusted platform for career growth.",
+  "stats": [
+    {
+      "number": "10K+",
+      "label": "Active Users"
+    },
+    {
+      "number": "5K+",
+      "label": "Job Listings"
+    },
+    {
+      "number": "95%",
+      "label": "Success Rate"
+    }
+  ],
+  "team": [
+    {
+      "id": 1,
+      "name": "Alice Johnson",
+      "role": "CEO & Founder",
+      "image": "https://via.placeholder.com/150x150?text=Alice"
+    },
+    {
+      "id": 2,
+      "name": "Bob Smith",
+      "role": "CTO",
+      "image": "https://via.placeholder.com/150x150?text=Bob"
+    },
+    {
+      "id": 3,
+      "name": "Carol White",
+      "role": "Head of Operations",
+      "image": "https://via.placeholder.com/150x150?text=Carol"
+    }
+  ]
+}
