@@ -1,0 +1,148 @@
+.main-footer { 
+    background-color: #FFFCEF; 
+  
+    font-family: Arial, sans-serif;
+    padding: 50px 0 0 0; 
+}
+
+.footer-content-container {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 40px 40px 40px; 
+    flex-wrap: wrap; 
+}
+
+/* --- Column Titles --- */
+.col-title {
+    font-size: 16px;
+    font-weight: bold;
+    color: #800020; /* 🔹 replaced green with maroon */
+    margin-bottom: 20px;
+    letter-spacing: 0.5px;
+}
+
+/* --- Column Styling --- */
+.footer-col {
+    padding: 0 15px;
+    min-width: 200px; 
+    margin-bottom: 30px; 
+}
+
+/* === Column 1: Brand Info === */
+.brand-info {
+    max-width: 300px;
+}
+
+.footer-logo {
+  font-size: 32px;
+  font-weight: 900;
+  margin: 0 0 10px 0;
+}
+
+.footer-logo .job {
+  color: #800020; /* 🔹 maroon for "Job" */
+}
+
+.footer-logo .vibes {
+  color: #000000; /* black for "Vibes" */
+}
+
+.footer-tagline {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #333333;
+    margin-bottom: 25px;
+}
+
+/* Social Icons */
+.social-icons a {
+    color: #000000;
+    font-size: 18px;
+    margin-right: 15px;
+    transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: #800020; /* 🔹 hover maroon */
+}
+
+/* === Column 2 & 3: Links === */
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #333333;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #800020; /* 🔹 hover maroon */
+}
+
+/* === Column 4: Contact Details === */
+.contact-details p {
+    font-size: 14px;
+    color: #333333;
+    margin: 0 0 10px 0;
+    line-height: 1.5;
+}
+
+.contact-details a {
+    color: #333333;
+    text-decoration: none;
+}
+
+.contact-details a:hover {
+    color: #800020; /* 🔹 hover maroon */
+}
+
+/* --- Copyright Section --- */
+.footer-copyright {
+    text-align: center;
+    font-size: 14px;
+    color: #333333;
+    padding: 20px 0;
+    background-color: #F9F4E6; /* slightly deeper ivory for footer base */
+}
+
+/* --- Responsive Adjustments --- */
+@media (max-width: 850px) {
+    .footer-content-container {
+        justify-content: space-around; 
+        padding: 0 20px 40px 20px;
+    }
+    .footer-col {
+        min-width: 40%;
+    }
+}
+
+@media (max-width: 550px) {
+    .footer-content-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .footer-col {
+        min-width: 90%;
+        padding: 0 15px;
+    }
+    .brand-info {
+        max-width: 100%;
+        margin-bottom: 30px;
+    }
+    .social-icons {
+        justify-content: center;
+        display: flex;
+    }
+}

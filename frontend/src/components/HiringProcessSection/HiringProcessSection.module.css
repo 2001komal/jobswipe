@@ -1,0 +1,145 @@
+/* --- Main Section Styling (Ivory Cream Background) --- */
+.hiringProcessSection {
+    background-color: #FFFCEF; /* Ivory Cream background */
+    color: #333;
+    padding: 80px 50px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+.sectionSubtitle {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 50px;
+}
+
+/* --- Grid Layout --- */
+.processContentGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.processSteps {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.verifiedCardContainer {
+    padding-top: 100px;
+}
+
+/* --- Individual Step Card Styling --- */
+.stepCard {
+    background-color: #FFFCEF;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(128, 0, 32, 0.15); /* maroon-tinted shadow */
+    display: flex;
+    align-items: flex-start;
+    border: 1px solid rgba(128, 0, 32, 0.2);
+}
+
+.stepMarkerIcon {
+    margin-right: 15px;
+    padding-top: 5px;
+    color: #800020; /* maroon */
+    font-size: 20px;
+}
+
+.stepTitle {
+    font-size: 18px;
+    font-weight: bold;
+    color: #1a1a1a;
+    margin: 0 0 5px 0;
+}
+
+.stepNumber {
+    color: #800020; /* maroon number */
+    margin-right: 5px;
+}
+
+.stepDescription {
+    font-size: 14px;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* --- Verified Resume Card Styling --- */
+.verifiedResumeCard {
+    background-color: #FFFCEF;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(128, 0, 32, 0.15);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    border: 1px solid rgba(128, 0, 32, 0.2);
+}
+
+.verifiedTitle {
+    font-size: 20px;
+    font-weight: bold;
+    color: #1a1a1a;
+    margin-top: 0;
+}
+
+.verifiedDescription {
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 25px;
+}
+
+/* --- Proceed Button Styling --- */
+.proceedBtn {
+    background-color: #FFF0F2; /* light maroon tint */
+    color: #800020;
+    border: 1px solid #800020;
+    padding: 12px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 16px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    width: 100%;
+    max-width: 300px;
+}
+
+.proceedBtn i {
+    margin-right: 8px;
+}
+
+.proceedBtn:hover {
+    background-color: #800020;
+    color: #FFFCEF; /* invert on hover */
+}
+
+/* --- Animation --- */
+.animateOnScroll {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.isVisible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* --- Responsive Adjustments --- */
+@media (max-width: 992px) {
+    .processContentGrid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .verifiedCardContainer {
+        padding-top: 0;
+        order: -1;
+    }
+}

@@ -1,0 +1,103 @@
+.testimonialsSection {
+  background-color: #fffcef;
+  color: #333;
+  padding: 80px 50px;
+  text-align: center;
+  font-family: 'Roboto', Arial, sans-serif;
+}
+
+.sectionSubtitle {
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 50px;
+}
+
+/* Grid Layout */
+.testimonialsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+  align-items: stretch;
+}
+
+/* Testimonial Card */
+.testimonialCard {
+  background-color: #fffcef;
+  padding: 30px;
+  border-radius: 8px;
+  text-align: left;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1), 0 1px 3px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.testimonialCard:hover {
+  transform: translateY(-5px);
+}
+
+/* Card Header */
+.cardHeader {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 15px;
+}
+
+.userInfo {
+  line-height: 1.2;
+}
+
+.userName {
+  font-size: 18px;
+  font-weight: bold;
+  color: #1a1a1a;
+  margin: 0;
+}
+
+.userTitle {
+  font-size: 14px;
+  color: #666;
+  margin: 0;
+}
+
+/* Quote and Rating */
+.userQuote {
+  font-size: 16px;
+  color: #444;
+  line-height: 1.6;
+  flex-grow: 1;
+  margin-bottom: 20px;
+}
+
+.starRating {
+  color: #FFB300;
+  font-size: 18px;
+  margin-top: auto;
+}
+
+.starRating i {
+  margin-right: 2px;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .testimonialsGrid {
+    grid-template-columns: 1fr;
+    max-width: 500px;
+  }
+}

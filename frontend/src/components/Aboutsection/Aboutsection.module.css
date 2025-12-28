@@ -1,0 +1,165 @@
+
+
+
+.aboutUsContainer {
+  background-color: #fffcef; /* Updated background */
+  color: #e0e0e0;
+  padding: 4rem 2rem;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: 'Arial', sans-serif;
+}
+
+.mainTitle {
+  font-size: 3.5rem;
+  color: #800020; /* Updated title color */
+  margin-bottom: 3rem;
+  position: relative;
+  letter-spacing: 0.05em;
+  font-weight: 700;
+  text-align: center;
+}
+
+.mainTitle::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: -10px;
+  width: 80px;
+  height: 4px;
+  background-color: #800020; /* Updated underline color */
+  border-radius: 2px;
+}
+
+/* Wrapper for the image and text columns */
+.contentWrapper {
+  display: flex;
+  flex-direction: row; /* Default to row layout (Text Left, Image Right) */
+  gap: 4rem; /* Space between columns */
+  max-width: 1200px; /* Max width for content */
+  width: 100%;
+  align-items: center; /* Center items vertically */
+  margin-bottom: 4rem; /* Space between the two large sections */
+}
+
+/* Modifier class to flip the order (Image Left, Text Right) */
+.reverseOrder {
+  flex-direction: row-reverse; /* Reverses the order of children */
+}
+
+/* Left/Right Column - Image */
+.imageColumn {
+  flex: 1; /* Take equal space */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.aboutImage {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 8px 16px rgba(128, 0, 32, 0.3); /* Updated glow to maroon */
+  transition: transform 0.3s ease-in-out;
+}
+
+.subTitle {
+  font-size: 2rem;
+  color: #800020; /* Updated subtitle */
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+  border-bottom: 2px solid rgba(128, 0, 32, 0.4); /* Updated underline */
+  padding-bottom: 0.5rem;
+  letter-spacing: 0.03em;
+}
+
+.aboutImage:hover {
+  transform: scale(1.02); /* Slight zoom on hover */
+}
+
+/* Left/Right Column - Text Content */
+.textColumn {
+  flex: 1; /* Take equal space */
+  display: flex;
+  flex-direction: column;
+}
+
+/* Paragraphs */
+.paragraph {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #110f0f; /* Slightly lighter text for readability */
+  margin-bottom: 1rem;
+}
+
+/* Strong text within paragraphs */
+.strongText {
+  color: #800020; /* Maroon for strong emphasis */
+  font-weight: 700;
+  display: block; /* Make the bold title take a new line */
+  margin-bottom: 0.3rem;
+}
+
+/* Section Separator */
+.sectionSeparator {
+  width: 50%;
+  border: 0;
+  height: 1px;
+  background-color: rgba(9, 8, 8, 0.1);
+  margin: 3rem 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+  .contentWrapper,
+  .reverseOrder {
+    flex-direction: column; /* Stack columns on smaller screens */
+    align-items: center; /* Center items when stacked */
+    gap: 3rem;
+  }
+
+  .imageColumn {
+    order: -1; /* Image comes first in the column stack */
+    width: 100%;
+  }
+  
+  .textColumn {
+    order: 1; /* Text comes second in the column stack */
+    width: 100%;
+  }
+
+  .mainTitle {
+    font-size: 2.8rem;
+  }
+
+  .subTitle {
+    font-size: 1.7rem;
+    text-align: center;
+  }
+
+  .paragraph {
+    font-size: 1rem;
+  }
+  
+  .strongText {
+    text-align: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .aboutUsContainer {
+    padding: 3rem 1rem;
+  }
+
+  .mainTitle {
+    font-size: 2.2rem;
+    margin-bottom: 2rem;
+  }
+
+  .subTitle {
+    font-size: 1.5rem;
+  }
+}

@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+.problemsSection {
+  background-color: #FFFCEF; /* Ivory Cream background */
+  padding: 80px 50px;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  color: #000; /* Black text */
+  overflow: hidden;
+}
+
+.sectionMainTitle {
+  font-size: 32px;
+  font-weight: 700;
+  color: #000; /* Black */
+  margin-bottom: 10px;
+}
+
+.sectionSubtitle {
+  color: #333; /* Slightly softer black for subtitle */
+  margin-bottom: 40px;
+}
+
+/* Grid Layout */
+.problemsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+  max-width: 1300px;
+  margin: 0 auto;
+  align-items: stretch;
+}
+
+/* Problem Card Style */
+.problemCard {
+  background-color: #FFFCEF; /* Ivory Cream card */
+  padding: 30px;
+  border-radius: 12px;
+  text-align: left;
+  opacity: 0;
+  transform: translateY(60px) scale(0.98);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  border: 1px solid #ccc; /* Subtle border to separate cards */
+}
+
+.cardIconContainer {
+  background-color: #800020; /* Maroon accent */
+  height: 60px;
+  width: 60px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 15px rgba(128, 0, 32, 0.4);
+}
+
+.cardIconContainer i {
+  color: #FFFCEF; /* Ivory icon on maroon */
+  font-size: 24px;
+}
+
+.cardTitle {
+  font-size: 20px;
+  font-weight: 600;
+  color: #000; /* Black title */
+  margin-bottom: 10px;
+}
+
+.cardDescription {
+  font-size: 16px;
+  color: #333; /* Softer black for paragraph */
+  line-height: 1.6;
+}
+
+/* 🌟 Animation Keyframes */
+@keyframes fadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(60px) scale(0.96);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* When animation triggers */
+.animateCard {
+  animation: fadeUp 0.8s ease-out forwards;
+}
+
+/* Hover effect */
+.problemCard:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 6px 20px rgba(128, 0, 32, 0.3); /* Soft maroon shadow */
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .problemsSection {
+    padding: 60px 20px;
+  }
+  .sectionMainTitle {
+    font-size: 26px;
+  }
+  .sectionSubtitle {
+    font-size: 15px;
+  }
+  .problemCard {
+    padding: 25px;
+  }
+}
